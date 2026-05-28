@@ -14,5 +14,5 @@ Feb–Mar 2026 | Bangalore
 ## Certificate
 Issued by Satyajeet Satpathy, Director – Sales & Marketing, Epson India
 
-## Report
-See report_inter.pdf for full documentation
+## report
+See `Epson internship.pdf` for full documentation
